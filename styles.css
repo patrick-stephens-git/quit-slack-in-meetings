@@ -1,0 +1,42 @@
+#quit-slack-overlay { /* Style the full-screen overlay container */
+  position: fixed; /* Fix the overlay to the viewport so it covers everything */
+  top: 0; /* Align to the top edge of the viewport */
+  left: 0; /* Align to the left edge of the viewport */
+  width: 100vw; /* Span the full viewport width */
+  height: 100vh; /* Span the full viewport height */
+  background-color: rgba(0, 0, 0, 0.92); /* Dark semi-transparent background to block the page */
+  display: flex; /* Use flexbox to center the content */
+  flex-direction: column; /* Stack children vertically */
+  align-items: center; /* Center children horizontally */
+  justify-content: center; /* Center children vertically */
+  z-index: 2147483647; /* Highest possible z-index to appear above all page content */
+}
+
+.quit-slack-message { /* Style the main heading text */
+  color: #ffffff; /* White text for contrast against dark background */
+  font-size: 42px; /* Large font size for prominence */
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; /* System font stack for clean rendering */
+  margin: 0 0 16px 0; /* Bottom margin to space from sub-message */
+}
+
+.quit-slack-sub-message { /* Style the secondary prompt text */
+  color: #cccccc; /* Slightly muted white for visual hierarchy */
+  font-size: 24px; /* Smaller than heading but still readable */
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; /* Matching system font stack */
+  margin: 0 0 48px 0; /* Bottom margin to space from button */
+}
+
+.quit-slack-button { /* Style the dismiss button */
+  background-color: #4CAF50; /* Green background to signal positive action */
+  color: #ffffff; /* White text on the button */
+  font-size: 22px; /* Large readable text on the button */
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; /* Matching system font stack */
+  padding: 18px 48px; /* Generous padding for a large click target */
+  border: none; /* Remove default button border */
+  border-radius: 8px; /* Rounded corners for modern look */
+  cursor: pointer; /* Show pointer cursor on hover */
+}
+
+.quit-slack-button:hover { /* Style the button hover state */
+  background-color: #43A047; /* Slightly darker green on hover for feedback */
+}
